@@ -1,0 +1,93 @@
+/* 시그널 패널 스타일 */
+
+.signals-list {
+    padding: 12px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.signal-item {
+    display: flex;
+    gap: 12px;
+    padding: 14px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    background: var(--bg-secondary);
+    border-left: 3px solid var(--accent-green);
+    transition: all 0.2s ease;
+}
+
+.signal-item:hover {
+    background: var(--bg-card-hover);
+}
+
+.signal-item:last-child {
+    margin-bottom: 0;
+}
+
+.signal-item.signal-breakout {
+    border-left-color: var(--accent-green);
+    background: var(--accent-green-dim);
+}
+
+.signal-item.signal-ready {
+    border-left-color: var(--accent-blue);
+    background: rgba(0, 170, 255, 0.1);
+}
+
+.signal-item.signal-volume {
+    border-left-color: var(--accent-purple);
+    background: rgba(170, 102, 255, 0.1);
+}
+
+.signal-icon {
+    font-size: 24px;
+    flex-shrink: 0;
+}
+
+.signal-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.signal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 4px;
+}
+
+.signal-stock {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.signal-score {
+    font-size: 12px;
+    font-family: var(--font-mono);
+    color: var(--accent-green);
+    font-weight: 600;
+}
+
+.signal-message {
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.4;
+    word-break: keep-all;
+}
+
+/* 빈 상태 */
+.signals-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 24px;
+    gap: 8px;
+    color: var(--text-muted);
+}
+
+.signals-empty span {
+    font-size: 32px;
+    opacity: 0.5;
+}

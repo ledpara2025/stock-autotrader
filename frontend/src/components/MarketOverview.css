@@ -1,0 +1,102 @@
+/* 시장 개요 스타일 */
+
+.market-overview {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.index-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 24px;
+    border-radius: 12px;
+    min-width: 240px;
+    flex: 1;
+}
+
+.index-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.index-name {
+    font-size: 13px;
+    color: var(--text-muted);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.index-value {
+    font-size: 24px;
+    font-weight: 700;
+    font-family: var(--font-mono);
+}
+
+.index-change {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-mono);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.index-change.positive {
+    color: var(--accent-green);
+}
+
+.index-change.negative {
+    color: var(--accent-red);
+}
+
+.change-arrow {
+    font-size: 12px;
+}
+
+/* 분석 요약 */
+.analysis-summary {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 16px 24px;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 300px;
+}
+
+.summary-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.summary-label {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.summary-value {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.summary-divider {
+    width: 1px;
+    height: 40px;
+    background: var(--border-color);
+}
+
+@media (max-width: 768px) {
+    .market-overview {
+        flex-direction: column;
+    }
+
+    .index-card,
+    .analysis-summary {
+        min-width: 100%;
+    }
+}

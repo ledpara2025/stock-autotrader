@@ -1,0 +1,84 @@
+/* App 레이아웃 스타일 */
+
+.app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-content {
+    flex: 1;
+    padding: 24px 0;
+}
+
+/* 대시보드 그리드 복원 */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+}
+
+@media (max-width: 1024px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* 패널 공통 스타일 */
+.panel {
+    background: var(--bg-card);
+    border-radius: 16px;
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+}
+
+.panel-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.panel-header h2 {
+    font-size: 18px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.panel-badge {
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    background: var(--accent-green-dim);
+    color: var(--accent-green);
+    font-weight: 500;
+}
+
+.panel-badge.live {
+    background: var(--accent-red-dim);
+    color: var(--accent-red);
+    animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* TOP 추천 섹션 */
+.top-picks-section {
+    min-height: 400px;
+}
+
+/* 차트 섹션 */
+.chart-section {
+    flex: 1;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 시그널 섹션 */
+.signals-section {
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+}
